@@ -18,6 +18,8 @@ Procedure Ops ships the **`sop-build`** skill: a structured, opinionated SOP aut
 
 Designed for founders, agency operators, and team leads who need to delegate cleanly the first time — not the third time after the VA has already broken three clients.
 
+Step-by-step guide and setup walkthrough: [Procedure Ops guide on charlieautomates.com](https://charlieautomates.com/free-resources/#procedure-ops)
+
 ---
 
 ## Why
