@@ -18,6 +18,8 @@ Procedure Ops ships the **`sop-build`** skill: a structured, opinionated SOP aut
 
 Designed for founders, agency operators, and team leads who need to delegate cleanly the first time — not the third time after the VA has already broken three clients.
 
+**Want your SOPs built and running?** Join [CC Strategic AI +](https://www.skool.com/cc-strategic-ai-plus/about): my 27-day Claude Code mastery program with a 1-click install setup file, and you work with us to land your first AI client in 90 days, or your money back.
+
 Step-by-step guide and setup walkthrough: [Procedure Ops guide on charlieautomates.com](https://charlieautomates.com/free-resources/#procedure-ops)
 
 ---
